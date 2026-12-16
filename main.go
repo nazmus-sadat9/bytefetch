@@ -18,7 +18,7 @@ func main() {
 	args := os.Args[1:] // get the args
 
 	if len(args) < 1 {
-		fmt.Fprintln(os.Stderr, "FlagError: unaccepted flag! Use --help")
+		fmt.Fprintln(os.Stderr, gray + "FlagError: unaccepted flag! Use --help" + reset)
 		os.Exit(1)
 	}
 
@@ -34,7 +34,7 @@ func main() {
 		runAll(sizeUnit)
 
 	case "-v", "--version":
-		fmt.Println("v" + version)
+		fmt.Println(bold + "v" + version + reset)
 
 	case "-h", "--help":
 		printHelp()
@@ -43,7 +43,7 @@ func main() {
 		updatePkg("bytefetch")
 
 	default:
-		fmt.Fprintln(os.Stderr, "FlagError: unaccepted flag! Use --help")
+		fmt.Fprintln(os.Stderr, gray + "FlagError: unaccepted flag! Use --help" + reset)
 		os.Exit(1)
 	}
 }
