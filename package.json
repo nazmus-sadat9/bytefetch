@@ -1,6 +1,6 @@
 {
   "name": "bytefetch",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "description": "A cli that calculate the project languages distribution percentages and measure the file size.",
   "bin": {
     "bytefetch": "bin/bytefetch.js"
