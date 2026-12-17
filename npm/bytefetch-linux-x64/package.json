@@ -1,0 +1,7 @@
+{
+  "name": "bytefetch-linux-x64",
+  "version": "2.0.0",
+  "os": ["linux"],
+  "cpu": ["x64"],
+  "files": ["bin"]
+}

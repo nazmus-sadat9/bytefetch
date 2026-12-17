@@ -1,0 +1,7 @@
+{
+  "name": "bytefetch-android-arm64",
+  "version": "2.0.0",
+  "os": ["android"],
+  "cpu": ["arm64"],
+  "files": ["bin"]
+}
