@@ -35,5 +35,5 @@ var langs = map[string]string{
 var skipDirs = map[string]bool{
 	"node_modules": true,
 	".git":         true,
-	".next":         true,
+	".next":        true,
 }
