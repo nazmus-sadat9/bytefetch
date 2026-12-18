@@ -8,7 +8,7 @@ import (
 	"path/filepath"
 )
 
-const version = "1.5.0" // current version
+const version = "2.0.0" // current version
 
 type langStat struct {
 	name string

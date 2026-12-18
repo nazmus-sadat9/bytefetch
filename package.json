@@ -11,12 +11,13 @@
     "bytefetch-linux-arm64": "2.0.0",
     "bytefetch-darwin-x64": "2.0.0",
     "bytefetch-darwin-arm64": "2.0.0",
-    "bytefetch-win32-x64": "2.0.0",
+    "bytefetch-windows-x64": "2.0.0",
     "bytefetch-android-arm64": "2.0.0"
   },
   "keywords": ["Calculation", "information"],
   "author": "Nazmus-Sadat",
   "license": "MIT",
+  "type": "module",
   "repository": {
     "type": "git",
     "url": "https://github.com/nazmus-sadat9/bytefetch.git"
