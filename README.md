@@ -1,20 +1,41 @@
 # Bytefetch
-A cli that calculate the project languages distribution percentages and measure the file size.
 
-**Windows support available**
-**This package is for Mac and Linux and Windows**
+A CLI that calculates the language distribution percentages of your project and measures the file size.
+
+Works on Linux, macOS, Windows and Android (Termux).
+
+## Install
+
+```bash
+npm install -g bytefetch
+```
 
 ## Usage
+
 ```bash
 bytefetch -r <unit>
 ```
 
+Examples:
+
+```bash
+bytefetch -r        # sizes in bytes
+bytefetch -r -kb    # sizes in kilobytes
+bytefetch -r -mb    # sizes in megabytes
+```
+
 ## Flags
-  -r, --run        run the tool
-  -v, --version    show the current version
-  -u, --update     update the package
-  -h, --help       show the help
+
+| Flag | Description |
+|---|---|
+| `-r`, `--run` | run the tool |
+| `-v`, `--version` | show the current version |
+| `-u`, `--update` | update the package |
+| `-h`, `--help` | show the help |
 
 ## Units
-  -kb              size shows in kilobytes
-  -mb              size shows in megabytes
+
+| Unit | Description |
+|---|---|
+| `-kb` | show sizes in kilobytes |
+| `-mb` | show sizes in megabytes |
